@@ -291,34 +291,28 @@ dependencies = [
 [[package]]
 name = "tree-sitter"
 version = "0.27.0"
-source = "git+https://github.com/kossnocorp/tree-sitter?branch=master#eacb95c85da15005f091729f3225609d0db67963"
+source = "git+https://github.com/kossnocorp/tree-sitter?rev=fdebe5619f6a64b1edd518864eae706b69e09fd3#fdebe5619f6a64b1edd518864eae706b69e09fd3"
 dependencies = [
  "cc",
  "regex",
  "regex-syntax",
  "serde_json",
  "streaming-iterator",
- "tree-sitter-language 0.1.7",
+ "tree-sitter-language",
 ]
 
 [[package]]
 name = "tree-sitter-language"
-version = "0.1.5"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c4013970217383f67b18aef68f6fb2e8d409bc5755227092d32efb0422ba24b8"
-
-[[package]]
-name = "tree-sitter-language"
 version = "0.1.7"
-source = "git+https://github.com/kossnocorp/tree-sitter?branch=master#eacb95c85da15005f091729f3225609d0db67963"
+source = "git+https://github.com/kossnocorp/tree-sitter?rev=fdebe5619f6a64b1edd518864eae706b69e09fd3#fdebe5619f6a64b1edd518864eae706b69e09fd3"
 
 [[package]]
 name = "tree-sitter-php"
 version = "0.24.2"
-source = "git+https://github.com/kossnocorp/tree-sitter-php?branch=master#7d07b41ce2d442ca9a90ed85d0075eccc17ae315"
+source = "git+https://github.com/kossnocorp/tree-sitter-php?rev=ce44c8673e8ef5433d9ef6611128de685fb76948#ce44c8673e8ef5433d9ef6611128de685fb76948"
 dependencies = [
  "cc",
- "tree-sitter-language 0.1.5",
+ "tree-sitter-language",
 ]
 
 [[package]]

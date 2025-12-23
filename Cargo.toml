@@ -12,8 +12,8 @@ crate-type = ["cdylib", "rlib"]
 
 [dependencies]
 wasm-bindgen = "0.2"
-tree-sitter = { git = "https://github.com/kossnocorp/tree-sitter", branch = "master" }
-tree-sitter-php = { git = "https://github.com/kossnocorp/tree-sitter-php", branch = "master" }
+tree-sitter = { git = "https://github.com/kossnocorp/tree-sitter", rev = "fdebe5619f6a64b1edd518864eae706b69e09fd3" }
+tree-sitter-php = { git = "https://github.com/kossnocorp/tree-sitter-php", rev = "ce44c8673e8ef5433d9ef6611128de685fb76948" }
 
 [dev-dependencies]
 wasm-bindgen-test = "0.3.56"
